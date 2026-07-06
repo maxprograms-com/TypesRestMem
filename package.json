@@ -1,0 +1,50 @@
+{
+    "name": "typesrestmem",
+    "productName": "TypesRestMem",
+    "version": "0.1.0",
+    "description": "TypeScript REST client for RemoteTM servers",
+    "keywords": [
+        "Translation Memory",
+        "TM",
+        "RemoteTM",
+        "REST"
+    ],
+    "type": "module",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "/dist"
+    ],
+    "scripts": {
+        "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+        "build": "npm run clean && tsc && node dist/copyResources.js"
+    },
+    "author": {
+        "name": "Rodolfo M. Raya",
+        "url": "https://maxprograms.com",
+        "email": "rmraya@maxprograms.com"
+    },
+    "license": "EPL-1.0",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/maxprograms-com/TypesRestMem.git"
+    },
+    "engines": {
+        "node": ">=24.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^24.13.2",
+        "typescript": "^6.0.3"
+    },
+    "dependencies": {
+        "typesxml": "^2.2.0",
+        "typesmatch": "^0.1.0"
+    }
+}

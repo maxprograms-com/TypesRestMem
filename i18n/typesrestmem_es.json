@@ -1,0 +1,13 @@
+{
+    "remoteUtils": {
+        "authenticationFailed": "Falló la autenticación con {0}",
+        "listMemoriesFailed": "No se pudieron obtener las memorias de {0}"
+    },
+    "restMemory": {
+        "requestFailed": "Falló la solicitud a {0}",
+        "uploadFailed": "Falló el envío de datos a {0}",
+        "downloadFailed": "Falló la descarga desde {0}",
+        "emptyResponseBody": "El servidor {0} devolvió una respuesta vacía",
+        "noRootElement": "No se pudo analizar un elemento XML en la respuesta del servidor"
+    }
+}
