@@ -1,5 +1,9 @@
 # TypesRestMem
 
+[![npm version](https://img.shields.io/npm/v/typesrestmem)](https://www.npmjs.com/package/typesrestmem)
+[![npm license](https://img.shields.io/npm/l/typesrestmem)](LICENSE)
+[![TypeScript](https://img.shields.io/badge/implementation-native%20TypeScript-3178c6)](https://www.typescriptlang.org/)
+
 TypesRestMem is a TypeScript REST client for [RemoteTM](https://www.maxprograms.com/products/remotetm.html) servers. It speaks RemoteTM's existing, open REST API — ticket-based authentication, memory management, TU search/storage, TMX import/export — from any Node/TypeScript application. RemoteTM itself is unchanged.
 
 ## Installation
